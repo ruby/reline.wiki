@@ -16,3 +16,6 @@
 - [all-escapes.txt](http://bjh21.me.uk/all-escapes/all-escapes.txt)
 - [Standard ECMA-48](http://www.ecma-international.org/publications/standards/Ecma-048.htm)
 
+## Windows Console API
+
+- [Console Functions - Windows Console](https://docs.microsoft.com/en-us/windows/console/console-functions)

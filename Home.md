@@ -1,5 +1,9 @@
 # Documents for Terminal Implementations
 
+This is a screen capture for README.md.
+
+[[images/irb_improved_by_reline.gif|irb_improved_by_reline.gif]]
+
 ## Key Sequences
 
 - [Input Sequences - Console Virtual Terminal Sequences - Windows Console](https://docs.microsoft.com/en-us/windows/console/console-virtual-terminal-sequences#input-sequences)

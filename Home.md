@@ -23,3 +23,24 @@ This is a screen capture for README.md.
 ## Windows Console API
 
 - [Console Functions - Windows Console](https://docs.microsoft.com/en-us/windows/console/console-functions)
+
+## Virtual Keyboard
+
+With non-ASCII input.
+
+### X Window System
+
+```
+$ setxkbmap de
+$ onboard
+```
+
+### Windows
+
+- [Use the On-Screen Keyboard (OSK) to type - Windows help](https://support.microsoft.com/en-us/help/10762/windows-use-on-screen-keyboard)
+- [On-Screen Keyboard language - Microsoft Community](https://answers.microsoft.com/en-us/windows/forum/windows_10-desktop/on-screen-keyboard-language/3882b6ea-7c2f-4878-b08d-0225d077115e)
+
+### macOS
+
+- [Use the Accessibility Keyboard on Mac - Apple Support](https://support.apple.com/guide/mac-help/use-the-accessibility-keyboard-mchlc74c1c9f/mac)
+- [Use the Keyboard Viewer on Mac - Apple Support](https://support.apple.com/guide/mac-help/use-the-keyboard-viewer-on-mac-mchlp1015/10.15/mac/10.15)

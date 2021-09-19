@@ -23,6 +23,9 @@ This is a screen capture for README.md.
 ## Windows Console API
 
 - [Console Functions - Windows Console](https://docs.microsoft.com/en-us/windows/console/console-functions)
+- [About Consoles - Windows Console | Microsoft Docs](https://docs.microsoft.com/en-us/windows/console/about-character-mode-applications)
+- [Consoles – Windows Desktop - Windows Console | Microsoft Docs](https://docs.microsoft.com/en-us/windows/console/consoles)
+- [Console Reference - Windows Console | Microsoft Docs](https://docs.microsoft.com/en-us/windows/console/console-reference)
 
 ## Virtual Keyboard
 

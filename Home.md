@@ -52,4 +52,5 @@ $ onboard
 
 ### inputrc
 
-- [Readline Init File (Bash Reference Manual)](https://www.gnu.org/software/bash/manual/html_node/Readline-Init-File.html)
+- [Readline Init File (Bash Reference Manual)](https://www.gnu.org/software/bash/manual/html_node/Readline-Init-File.html) inputrc
+- [Bindable Readline Commands (Bash Reference Manual)](https://www.gnu.org/software/bash/manual/html_node/Bindable-Readline-Commands.html) all macros

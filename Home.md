@@ -47,3 +47,9 @@ $ onboard
 
 - [Use the Accessibility Keyboard on Mac - Apple Support](https://support.apple.com/guide/mac-help/use-the-accessibility-keyboard-mchlc74c1c9f/mac)
 - [Use the Keyboard Viewer on Mac - Apple Support](https://support.apple.com/guide/mac-help/use-the-keyboard-viewer-on-mac-mchlp1015/10.15/mac/10.15)
+
+## GNU Readline
+
+### inputrc
+
+- [Readline Init File (Bash Reference Manual)](https://www.gnu.org/software/bash/manual/html_node/Readline-Init-File.html)

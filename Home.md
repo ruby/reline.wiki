@@ -32,6 +32,11 @@ This is a screen capture for README.md.
 - [Virtual-Key Codes (Winuser.h) - Win32 apps | Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
 - [The state of the control keys (KEY_EVENT_RECORD structure - Windows Console | Microsoft Docs)](https://docs.microsoft.com/en-us/windows/console/key-event-record-str)
 
+### misc
+
+- [Windows Terminal Advanced Profile Settings | Microsoft Docs](https://docs.microsoft.com/en-us/windows/terminal/customize-settings/profile-advanced)
+- [Why Ctrl+Alt shouldn't be used as a shortcut modifier - The Old New Thing](https://devblogs.microsoft.com/oldnewthing/20040329-00/?p=40003)
+
 ## Virtual Keyboard
 
 With non-ASCII input.

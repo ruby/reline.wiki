@@ -27,6 +27,11 @@ This is a screen capture for README.md.
 - [Consoles – Windows Desktop - Windows Console | Microsoft Docs](https://docs.microsoft.com/en-us/windows/console/consoles)
 - [Console Reference - Windows Console | Microsoft Docs](https://docs.microsoft.com/en-us/windows/console/console-reference)
 
+### key input info
+
+- [Virtual-Key Codes (Winuser.h) - Win32 apps | Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
+- [The state of the control keys (KEY_EVENT_RECORD structure - Windows Console | Microsoft Docs)](https://docs.microsoft.com/en-us/windows/console/key-event-record-str)
+
 ## Virtual Keyboard
 
 With non-ASCII input.
